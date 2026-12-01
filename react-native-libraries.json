@@ -25882,5 +25882,15 @@
     "ios": true,
     "android": true,
     "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/melihmuratpesmen/expo-ai-assistant",
+    "examples": ["https://github.com/melihmuratpesmen/expo-ai-assistant/tree/main/example"],
+    "images": [
+      "https://raw.githubusercontent.com/melihmuratpesmen/expo-ai-assistant/main/docs/media/demo-full-page.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
   }
 ]
